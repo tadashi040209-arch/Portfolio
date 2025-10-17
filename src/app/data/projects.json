@@ -1,0 +1,103 @@
+[
+  {
+    "name": "ClinicSense",
+    "image": "/assets/projects/thumbnails/ClinicSense.png",
+    "description": "ClinicSense is an all-in-one practice management platform for massage and allied health clinics—combining online booking, scheduling, and HIPAA/PIPEDA-aligned workflows.",
+    "tags": ["Scheduling", "Online Booking", "SOAP Notes", "HIPAA/PIPEDA"],
+    "year": 2023,
+    "gradient": "linear-gradient(#17736A, #1B7F72, #1E8A79)",
+    "rotate": "rotate(2deg)"
+  },
+  {
+    "name": "Wolf & Badger",
+    "image": "/assets/projects/thumbnails/WolfAndBadger.png",
+    "description": "Wolf & Badger is a curated marketplace showcasing independent fashion, jewelry, beauty, and homeware brands—focused on quality craftsmanship, editorial shopping experience.",
+    "tags": ["Marketplace", "Ecommerce", "Independent Brands", "Fashion", "Homeware"],
+    "year": 2022,
+    "gradient": "linear-gradient(#111111, #2A2A2A, #444444)",
+    "rotate": "rotate(1deg)"
+  }
+  ,
+  {
+    "name": "ROADBOOK",
+    "image": "/assets/projects/thumbnails/Roadbook.png",
+    "description": "ROADBOOK is a digital travel platform featuring city guides, long-form features, photography, and interviews—curated for creative, globally minded travelers with a focus on quality insights.",
+    "tags": ["Travel", "City Guides", "Editorial", "Photography", "Culture"],
+    "year": 2023,
+    "gradient": "linear-gradient(#0F2F3A, #154553, #1B5A6C)",
+    "rotate": "rotate(1deg)"
+  }
+  ,
+  {
+    "name": "REC Group",
+    "image": "/assets/projects/thumbnails/RECGroup.png",
+    "description": "REC Group is a Norwegian-founded solar energy company (1996) known for high-efficiency, combining innovation with a strong sustainability focus in Singapore.",
+    "tags": ["Solar Panels", "Alpha Pure (HJT)", "Sustainability", "Norwegian Heritage", "Global Operations"],
+    "year": 2024,
+    "gradient": "linear-gradient(#135A6A, #19707F, #1E8694)",
+    "rotate": "rotate(1deg)"
+  }
+  ,
+  {
+    "name": "De Fortuyne",
+    "image": "/assets/projects/thumbnails/DeFortuyne.png",
+    "description": "De Fortuyne is a stylish food-sharing restaurant in the heart of Mechelen, led by hosts Nikita and Ken. Set across three characterful rooms, contemporary setting with attentive service.",
+    "tags": ["Restaurant", "Foodsharing", "Mechelen", "Belgian Cuisine", "Fine Dining"],
+    "year": 2024,
+    "gradient": "linear-gradient(#0E4D55, #15636C, #1B7A7F)",
+    "rotate": "rotate(1deg)"
+  },
+  {
+    "name": "FLUX (DriveFlux)",
+    "image": "/assets/projects/thumbnails/DriveFlux.png",
+    "description": "FLUX is Malaysia’s all-inclusive car (and motorcycle) subscription service—no down payment, no hidden fees—covering insurance, with concierge delivery and the ability to swap cars.",
+    "tags": ["Car Subscription", "All-Inclusive", "Concierge Delivery", "Swap Cars", "Malaysia"],
+    "year": 2025,
+    "gradient": "linear-gradient(#0F4E54, #15636B, #1B7A80)",
+    "rotate": "rotate(1deg)"
+  },
+  {
+    "name": "CoinDeno",
+    "website": "https://coindeno.netlify.app/",
+    "image": "/assets/projects/thumbnails/coindeno.webp",
+    "description": "A mobile app that allows you to track your favorite cryptocurrencies and build your own portfolio.",
+    "tags": ["React Native", "Expo", "Firebase", "JavaScript"],
+    "year": 2022,
+    "github": "https://github.com/soodaayush/coindeno",
+    "gradient": "linear-gradient(#2082AB, #22699C, #23508D)",
+    "rotate": "rotate(358deg)"
+  },
+  {
+    "name": "Pac Man",
+    "website": "https://pac-man-wb.netlify.app/",
+    "image": "/assets/projects/thumbnails/pac-man.webp",
+    "description": "A website that allows you to play the iconic game, Pac Man.",
+    "tags": ["HTML", "SCSS", "JavaScript"],
+    "year": 2021,
+    "github": "https://github.com/soodaayush/pac-man",
+    "gradient": "linear-gradient(#5D427F, #825B8F, #9B6B9A)",
+    "rotate": "rotate(2deg)"
+  },
+  {
+    "name": "CoinDeno Web",
+    "website": "https://warbaddy.com/",
+    "image": "/assets/projects/thumbnails/coindeno-web.webp",
+    "description": "Similar to CoinDeno, this is a web version, which allows you to track your favorite cryptocurrencies and build your own portfolio.",
+    "tags": ["React", "Redux", "Firebase", "Tailwind CSS"],
+    "year": 2021,
+    "github": "https://github.com/soodaayush/coindeno-web",
+    "gradient": "linear-gradient(#C57D3E, #C2683E, #BF533E)",
+    "rotate": "rotate(358deg)"
+  },
+  {
+    "name": "Frontend Mentor Challenges",
+    "website": "https://challenges-wb.netlify.app/",
+    "image": "/assets/projects/thumbnails/frontend-mentor-challenges.webp",
+    "description": "A collection of my completed Frontend Mentor challenges.",
+    "tags": ["HTML", "SCSS", "JavaScript"],
+    "year": 2020,
+    "github": "https://github.com/soodaayush/frontend-mentor-challenges",
+    "gradient": "linear-gradient(#715D6A, #914E60, #B03F56)",
+    "rotate": "rotate(2deg)"
+  }
+]

@@ -1,0 +1,167 @@
+import "./styles/global/globals.css";
+
+import Header from "./components/global/header";
+import Footer from "./components/global/footer";
+
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { ThemeProvider } from "next-themes";
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#12192b",
+};
+
+export const metadata = {
+  title: "Portfolio | Tadashi",
+  description:
+    "Welcome to my personal portfolio. Discover my skills, projects, interests, and experience.",
+  creator: "Tadashi",
+  keywords: [
+    "portfolio",
+    "Tadashi",
+    "developer",
+    "programming",
+    "tech",
+    "web development",
+    "software engineer",
+    "projects",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large",
+    "max-snippet": -1,
+    "max-video-preview": -1,
+    googleBot: "index, follow",
+  },
+  category: "portfolio",
+  openGraph: {
+    title: "Tadashi",
+    description: "Tadashi's Portfolio",
+    url: "https://www.Tadashi.com/",
+    siteName: "Tadashi",
+    images: [
+      {
+        url: "https://www.Tadashi.com/assets/openGraph/banner.png",
+        width: 800,
+        height: 600,
+        type: "image/png",
+        alt: "Blue text on dark background",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  appleWebApp: {
+    title: "Tadashi",
+    statusBarStyle: "default",
+    capable: true,
+  },
+  icons: {
+    icon: [
+      {
+        url: "/favicon/favicon.ico",
+        type: "image/x-icon",
+      },
+      {
+        url: "/favicon/favicon-16x16.png",
+        sizes: "16x16",
+        type: "image/png",
+      },
+      {
+        url: "/favicon/favicon-32x32.png",
+        sizes: "32x32",
+        type: "image/png",
+      },
+      {
+        url: "/favicon/android-chrome-192x192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        url: "/favicon/android-chrome-512x512.png",
+        sizes: "512x512",
+        type: "image/png",
+      },
+    ],
+    shortcut: [
+      {
+        url: "/favicon/favicon.ico",
+        type: "image/x-icon",
+      },
+    ],
+    apple: [
+      {
+        url: "/favicon/apple-touch-icon.png",
+        type: "image/png",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tadashi",
+    description: "Tadashi's Portfolio",
+    images: ["https://www.Tadashi.com/assets/openGraph/banner.png"],
+  },
+  alternates: {
+    canonical: "https://www.Tadashi.com/",
+  },
+};
+
+const structuredData = {
+  "@context": "http://schema.org",
+  "@type": "Person",
+  name: "Tadashi",
+  url: "https://www.aayusTadashihsood.com",
+  description:
+    "Hi, I'm Tadashi And I am a fullstack developer! I'm based in Nova Scotia, Canada, and I'm passionate about Math, Software Engineering, Gaming, and Jiu Jitsu.",
+  sameAs: [
+    "https://www.linkedin.com/in/soodaayush/",
+    "https://github.com/soodaayush",
+    "https://www.youtube.com/@soodaayush",
+    "https://leetcode.com/u/soodaayush/",
+  ],
+  image: {
+    "@type": "ImageObject",
+    url: "https://www.Tadashi.com/assets/welcome/Tadashi.webp",
+  },
+  jobTitle: "Fullstack Developer",
+  worksFor: {
+    "@type": "Organization",
+    name: "Freelance",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+1 (902)-789-4315",
+    contactType: "Developer Support",
+    areaServed: "Global",
+    availableLanguage: "English",
+  },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Halifax",
+    addressRegion: "Nova Scotia",
+    addressCountry: "Canada",
+  },
+};
+
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+          <Header />
+          {children}
+          <Footer />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+          />
+          <GoogleAnalytics gaId="G-ZSFY8QD3JM" />
+        </ThemeProvider>
+      </body>
+    </html>
+  );
+}

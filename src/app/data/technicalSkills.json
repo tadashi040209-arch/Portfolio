@@ -1,0 +1,64 @@
+[
+  {
+    "type": "Frontend",
+    "skills": [
+      { "id": 1, "name": "Angular.js",   "experience": "4+ Years" },
+      { "id": 2, "name": "Bootstrap CSS","experience": "2 Years" },
+      { "id": 3, "name": "CSS",          "experience": "5 Years" },
+      { "id": 4, "name": "HTML",         "experience": "5 Years" },
+      { "id": 5, "name": "JavaScript",   "experience": "3 Years" },
+      { "id": 6, "name": "Next.js",      "experience": "4+ Years" },
+      { "id": 7, "name": "React.js",     "experience": "5+ Years" },
+      { "id": 8, "name": "SCSS",         "experience": "5 Years" },
+      { "id": 9, "name": "Tailwind CSS", "experience": "3 Years" }
+    ]
+  },
+  {
+    "type": "Backend",
+    "skills": [
+      { "id": 1,  "name": "C++",                    "experience": "1 Year" },
+      { "id": 2,  "name": "Django",                 "experience": "4+ Years" },
+      { "id": 3,  "name": "Firebase",               "experience": "2 Years" },
+      { "id": 4,  "name": "Flask",                  "experience": "5+ Years" },
+      { "id": 5,  "name": "Full-Stack Development", "experience": "8+ Years" },
+      { "id": 6,  "name": "GraphQL",                "experience": "3+ Years" },
+      { "id": 7,  "name": "MongoDB",                "experience": "6+ Years" },
+      { "id": 8,  "name": "Node.js",                "experience": "3 Years" },
+      { "id": 9,  "name": "PostgreSQL",             "experience": "6+ Years" },
+      { "id": 10, "name": "Python",                 "experience": "2 Years" },
+      { "id": 11, "name": "REST API Development",   "experience": "8+ Years" },
+      { "id": 12, "name": "SQL",                    "experience": "2 Years" }
+    ]
+  },
+  {
+    "type": "DevOps/Tools",
+    "skills": [
+      { "id": 13, "name": "AWS",        "experience": "4+ Years" },
+      { "id": 14, "name": "Cloudflare", "experience": "2 Years" },
+      { "id": 15, "name": "Docker",     "experience": "5+ Years" },
+      { "id": 16, "name": "Git",        "experience": "5 Years" },
+      { "id": 17, "name": "GitHub",     "experience": "5 Years" },
+      { "id": 18, "name": "Netlify",    "experience": "5 Years" },
+      { "id": 19, "name": "NPM",        "experience": "3 Years" },
+      { "id": 20, "name": "Yarn",       "experience": "2 Years" }
+    ]
+  },
+  {
+    "type": "Mobile",
+    "skills": [
+      { "id": 21, "name": "Android",      "experience": "3 Years" },
+      { "id": 22, "name": "iOS",          "experience": "3 Years" },
+      { "id": 23, "name": "React Native", "experience": "3 Years" }
+    ]
+  },
+  {
+    "type": "AI",
+    "skills": [
+      { "id": 24, "name": "AI Development",   "experience": "3+ Years" },
+      { "id": 25, "name": "Machine Learning", "experience": "3+ Years" },
+      { "id": 26, "name": "PyTorch",          "experience": "2+ Years" },
+      { "id": 27, "name": "TensorFlow",       "experience": "2+ Years" },
+      { "id": 28, "name": "NLP",       "experience": "2+ Years" }
+    ]
+  }
+]

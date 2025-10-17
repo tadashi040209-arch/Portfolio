@@ -1,7 +1,5 @@
 # Portfolio Website v2
 
-<img width="1920" height="1080" alt="Portfolio _ Tadashi" src="https://github.com/user-attachments/assets/b71e4d0d-9355-4aba-a294-e8334a103486" />
-
 ## Inspiration
 
 The first version of my portfolio felt… dated. I wanted something cleaner, more dynamic, and easier to maintain. So I gave it a complete makeover, this time powered by Next.js. It's not just a redesign; it's a rethinking of how I present myself online.
